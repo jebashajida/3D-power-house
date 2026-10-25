@@ -1,0 +1,47 @@
+[
+  {
+    "file": "public/models/battery-rack.glb",
+    "sha256": "c5b17ddf5f21a7d55b35542f9a22fd2903906121af52f4bc3dde2caf5e9a4cc8",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/mv-switchgear.glb",
+    "sha256": "c0f47c827e0a712e45cba84d945c22040f8a9d3dcc16b5020fd03738adcfb218",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/control-desk.glb",
+    "sha256": "e27ea14009a2b7fb3c03ea9290887a0deb5ca1db07958e3d32232b5e8c0972b9",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/power-house-shell.glb",
+    "sha256": "063616a168cba2dbb92ea49adc0e8002ce08d3ce0ba5dbd5d592964b685e9a33",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/cable-tray.glb",
+    "sha256": "38c88ec548ac9600a26f2de25769e7b901c322817d1799ff153edbb3d0eef365",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/dry-transformer.glb",
+    "sha256": "59d7608968b5085b26636078ac00e4e574ace1d27fe1d7264e39bca20e4fa9d8",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/personnel-door.glb",
+    "sha256": "168a663fdbbf869cb4db63f260840f593d22507ce948418f2de04493b9becf76",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/safety-station.glb",
+    "sha256": "0835995dddcf65c85b42b70ae2fe4f0798bab7d03b8b4a42ea043d96ee03bc18",
+    "identical_to_original": true
+  },
+  {
+    "file": "public/models/substation-reference.glb",
+    "sha256": "97fe4594c6d1bc822b108cadf442bc99cf9f69c8cfb7964632de6ea0afaf546f",
+    "identical_to_original": true
+  }
+]

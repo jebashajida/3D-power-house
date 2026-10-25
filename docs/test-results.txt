@@ -1,0 +1,200 @@
+
+> gridline-power-house@1.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: click selection starts the correct bundled introduction
+ok 1 - click selection starts the correct bundled introduction
+  ---
+  duration_ms: 4.157855
+  type: 'test'
+  ...
+# Subtest: clicking another component stops and unloads the previous recording
+ok 2 - clicking another component stops and unloads the previous recording
+  ---
+  duration_ms: 0.918624
+  type: 'test'
+  ...
+# Subtest: Stop cancels playback and resets the status
+ok 3 - Stop cancels playback and resets the status
+  ---
+  duration_ms: 0.852727
+  type: 'test'
+  ...
+# Subtest: blocked autoplay displays an actionable message
+ok 4 - blocked autoplay displays an actionable message
+  ---
+  duration_ms: 0.975589
+  type: 'test'
+  ...
+# Subtest: audio volume is clamped and retained across new selections
+ok 5 - audio volume is clamped and retained across new selections
+  ---
+  duration_ms: 0.961097
+  type: 'test'
+  ...
+# Subtest: hidden tabs stop the current introduction
+ok 6 - hidden tabs stop the current introduction
+  ---
+  duration_ms: 1.01695
+  type: 'test'
+  ...
+# Subtest: unmount releases audio and ignores late promises
+ok 7 - unmount releases audio and ignores late promises
+  ---
+  duration_ms: 0.920688
+  type: 'test'
+  ...
+# Subtest: end-of-recording is reflected in the player state
+ok 8 - end-of-recording is reflected in the player state
+  ---
+  duration_ms: 0.758246
+  type: 'test'
+  ...
+# Subtest: all 39 identities and voice scripts are present
+ok 9 - all 39 identities and voice scripts are present
+  ---
+  duration_ms: 1.717331
+  type: 'test'
+  ...
+# Subtest: every named group in the supplied GLB has a specific introduction
+ok 10 - every named group in the supplied GLB has a specific introduction
+  ---
+  duration_ms: 5.469383
+  type: 'test'
+  ...
+# Subtest: meters and individual safety items can be distinguished from their parent assembly
+ok 11 - meters and individual safety items can be distinguished from their parent assembly
+  ---
+  duration_ms: 0.353154
+  type: 'test'
+  ...
+# Subtest: voice regeneration manifest matches the runtime catalog exactly
+ok 12 - voice regeneration manifest matches the runtime catalog exactly
+  ---
+  duration_ms: 0.854129
+  type: 'test'
+  ...
+# Subtest: no source model is referenced from an external URL
+ok 13 - no source model is referenced from an external URL
+  ---
+  duration_ms: 0.181419
+  type: 'test'
+  ...
+# Subtest: front door can be entered and exited
+ok 14 - front door can be entered and exited
+  ---
+  duration_ms: 4.870413
+  type: 'test'
+  ...
+# Subtest: walk around the east wall without being snapped indoors
+ok 15 - walk around the east wall without being snapped indoors
+  ---
+  duration_ms: 1.273551
+  type: 'test'
+  ...
+# Subtest: walk around the west wall without being snapped indoors
+ok 16 - walk around the west wall without being snapped indoors
+  ---
+  duration_ms: 1.526227
+  type: 'test'
+  ...
+# Subtest: can approach the yard from the exterior
+ok 17 - can approach the yard from the exterior
+  ---
+  duration_ms: 0.984492
+  type: 'test'
+  ...
+# Subtest: can circle the complete west tower base
+ok 18 - can circle the complete west tower base
+  ---
+  duration_ms: 0.421406
+  type: 'test'
+  ...
+# Subtest: can circle the complete east tower base
+ok 19 - can circle the complete east tower base
+  ---
+  duration_ms: 0.358262
+  type: 'test'
+  ...
+# Subtest: meter panel destination is reachable from the entrance
+ok 20 - meter panel destination is reachable from the entrance
+  ---
+  duration_ms: 0.625579
+  type: 'test'
+  ...
+# Subtest: cannot walk through front solid wall
+ok 21 - cannot walk through front solid wall
+  ---
+  duration_ms: 0.210572
+  type: 'test'
+  ...
+# Subtest: cannot tunnel through side wall at a large timestep
+ok 22 - cannot tunnel through side wall at a large timestep
+  ---
+  duration_ms: 0.402788
+  type: 'test'
+  ...
+# Subtest: cannot tunnel through the back wall
+ok 23 - cannot tunnel through the back wall
+  ---
+  duration_ms: 0.481765
+  type: 'test'
+  ...
+# Subtest: slides along wall rather than freezing both axes
+ok 24 - slides along wall rather than freezing both axes
+  ---
+  duration_ms: 0.229411
+  type: 'test'
+  ...
+# Subtest: all shortcuts land outside collision geometry
+ok 25 - all shortcuts land outside collision geometry
+  ---
+  duration_ms: 0.216542
+  type: 'test'
+  ...
+# Subtest: full outer bounds contain both complete tower views
+ok 26 - full outer bounds contain both complete tower views
+  ---
+  duration_ms: 0.099408
+  type: 'test'
+  ...
+# Subtest: outer world limits prevent leaving the floor
+ok 27 - outer world limits prevent leaving the floor
+  ---
+  duration_ms: 0.209571
+  type: 'test'
+  ...
+# Subtest: outside beside the building is not labeled an indoor room
+ok 28 - outside beside the building is not labeled an indoor room
+  ---
+  duration_ms: 0.132647
+  type: 'test'
+  ...
+# Subtest: inside retains room zone labeling
+ok 29 - inside retains room zone labeling
+  ---
+  duration_ms: 0.094099
+  type: 'test'
+  ...
+# Subtest: ground height follows the yard slab, not an equipment roof
+ok 30 - ground height follows the yard slab, not an equipment roof
+  ---
+  duration_ms: 0.186166
+  type: 'test'
+  ...
+# Subtest: collision records have valid extents and unique names
+ok 31 - collision records have valid extents and unique names
+  ---
+  duration_ms: 0.175911
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.945296

@@ -1,0 +1,44 @@
+
+> gridline-power-house@1.1.0 check:audio
+> node scripts/validate-audio.mjs
+
+switchgear               132 KiB  OK
+meter                    129 KiB  OK
+indoor-transformer       128 KiB  OK
+control-desk             117 KiB  OK
+battery                  134 KiB  OK
+cable-tray               125 KiB  OK
+safety-station           126 KiB  OK
+extinguisher             120 KiB  OK
+eyewash                  119 KiB  OK
+door                     107 KiB  OK
+building                 125 KiB  OK
+trench                   99 KiB  OK
+yard-foundations         122 KiB  OK
+yard-building            134 KiB  OK
+yard-transformer-01      131 KiB  OK
+yard-transformer-02      142 KiB  OK
+entry-frames             118 KiB  OK
+gantries                 106 KiB  OK
+conductors               115 KiB  OK
+disconnect-1             126 KiB  OK
+disconnect-2             117 KiB  OK
+breaker-1                133 KiB  OK
+disconnect-3             102 KiB  OK
+disconnect-4             101 KiB  OK
+breaker-2                102 KiB  OK
+arresters                107 KiB  OK
+basin                    108 KiB  OK
+shelter                  111 KiB  OK
+insulator-rack           113 KiB  OK
+tower-west               131 KiB  OK
+tower-east               113 KiB  OK
+pole-01                  95 KiB  OK
+pole-02                  79 KiB  OK
+distribution-lines       100 KiB  OK
+transmission-lines       124 KiB  OK
+fence                    113 KiB  OK
+walkways                 100 KiB  OK
+yard-safety              95 KiB  OK
+yard-trenches            109 KiB  OK
+39 introductions / 4.40 MiB

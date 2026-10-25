@@ -1,0 +1,7 @@
+{
+  "west_playback": "PASS",
+  "replacement_playback": "PASS",
+  "stop": "PASS",
+  "browser_decoded_mp3s": 39,
+  "note": "Standalone offline browser audio harness, not the full React/Three.js application."
+}

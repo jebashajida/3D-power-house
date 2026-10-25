@@ -1,0 +1,13 @@
+
+> gridline-power-house@1.1.0 check:assets
+> node scripts/validate-assets.mjs
+
+power-house-shell.glb             6.6 KiB   13 nodes   13 meshes  OK
+mv-switchgear.glb                 6.8 KiB   10 nodes   10 meshes  OK
+dry-transformer.glb               5.8 KiB    8 nodes    8 meshes  OK
+control-desk.glb                  5.8 KiB    8 nodes    8 meshes  OK
+battery-rack.glb                  9.3 KiB   25 nodes   25 meshes  OK
+cable-tray.glb                    7.2 KiB   16 nodes   16 meshes  OK
+safety-station.glb                5.4 KiB    5 nodes    5 meshes  OK
+personnel-door.glb                4.7 KiB    3 nodes    3 meshes  OK
+substation-reference.glb      10106.3 KiB   28 nodes   27 meshes  OK

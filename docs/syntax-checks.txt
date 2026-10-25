@@ -1,0 +1,1 @@
+8 JS/JSX files transpiled; 0 syntax errors.
